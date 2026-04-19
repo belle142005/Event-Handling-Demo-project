@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Handling Demo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Event Handling Demo</h1>
+
+        <div id="output" class="output-box">Perform an action to see results...</div>
+
+        <button id="clickBtn">Click Me</button>
+
+        <div class="control-group">
+            <label for="textInput">Type something:</label>
+            <input type="text" id="textInput" placeholder="Input/Change event">
+        </div>
+
+        <div id="hoverBox" class="hover-area">Hover over me!</div>
+
+        <p>Last key pressed: <span id="lastKey">-</span></p>
+
+        <form id="demoForm">
+            <input type="text" id="formInput" placeholder="Enter name for focus/blur" required>
+            <button type="submit">Submit Form</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
